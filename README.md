@@ -145,7 +145,7 @@ cyp2c19-clopidogrel-pharmacogenomics/
 
 The complete research report is available here:
 
-📄 **[Read the Pharmacogenomic Research Report](report/research_report.pdf)**
+📄 **[Read the Pharmacogenomic Research Report](report/CYP2C19_Preprint_v1.pdf)**
 
 ## Limitations
 
@@ -180,6 +180,7 @@ The University of Burdwan
 
 - **Preprint (Preprints.org, v1):** [https://doi.org/10.20944/preprints202612.2396.v1](https://doi.org/10.20944/preprints202612.2396.v1) ([Direct page](https://www.preprints.org/manuscript/202612.2396/v1))
 - **Data & Analysis Archive (Zenodo):** [https://doi.org/10.5281/zenodo.25201933](https://doi.org/10.5281/zenodo.25201933)
+- **Preprint PDF (mirror, v1):** [report/CYP2C19_Preprint_v1.pdf](report/CYP2C19_Preprint_v1.pdf)
 - **Author:** Soumojit Ghosh — St. Xavier's College (Autonomous), Burdwan, The University of Burdwan | [ORCID: 0009-0007-5749-3079](https://orcid.org/0009-0007-5749-3079)
 
 ## How to Cite
