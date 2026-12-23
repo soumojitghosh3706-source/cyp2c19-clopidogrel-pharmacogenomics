@@ -11,7 +11,9 @@
 ![Variant](https://img.shields.io/badge/Variant-rs4244285-orange)
 ![Drug](https://img.shields.io/badge/Drug-Clopidogrel-green)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25201933.svg)](https://doi.org/10.5281/zenodo.25201933)
+[![Preprints.org](https://img.shields.io/badge/Preprints.org-10.20944%2Fpreprints202612.2396.v1-orange)](https://doi.org/10.20944/preprints202612.2396.v1)
+[![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.25201933.svg)](https://doi.org/10.5281/zenodo.25201933)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--5749--3079-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-5749-3079)
 ---
 
 ## Overview
