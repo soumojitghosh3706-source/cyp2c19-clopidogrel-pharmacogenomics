@@ -1,18 +1,34 @@
-
 cff-version: 1.2.0
-message: "If you use this repository in your research, please cite it."
-title: "Pharmacogenomic Analysis of CYP2C19*2 and Its Impact on Clopidogrel Response"
-authors:
-  - family-names: Ghosh
-    given-names: Soumojit
+message: "If you use this analysis or associated data, please cite both the preprint and the Zenodo archive."
+title: "Population Distribution and Clinical Pharmacogenomic Implications of CYP2C19*2 (rs4244285) for Clopidogrel Response"
 type: software
-abstract: >
-  A pharmacogenomic research project investigating the CYP2C19*2
-  variant (rs4244285), its influence on clopidogrel metabolism,
-  population allele frequencies, and clinical implications.
+authors:
+  - family-names: "Ghosh"
+    given-names: "Soumojit"
+    orcid: "https://orcid.org/0009-0007-5749-3079"
+    affiliation: "St. Xavier's College (Autonomous), Burdwan, The University of Burdwan"
+repository-code: "https://github.com/soumojitghosh3706-source/cyp2c19-clopidogrel-pharmacogenomics"
+url: "https://www.preprints.org/manuscript/202612.2396/v1"
+doi: "10.5281/zenodo.25201933"
 keywords:
-  - Pharmacogenomics
   - CYP2C19
-  - Clopidogrel
-  - Population Genetics
-  - Drug Metabolism
+  - CYP2C19*2
+  - rs4244285
+  - clopidogrel
+  - pharmacogenomics
+  - allele frequency
+  - South Asian populations
+  - CPIC
+preferred-citation:
+  type: article
+  title: "Population Distribution and Clinical Pharmacogenomic Implications of CYP2C19*2 (rs4244285) for Clopidogrel Response"
+  authors:
+    - family-names: "Ghosh"
+      given-names: "Soumojit"
+      orcid: "https://orcid.org/0009-0007-5749-3079"
+      affiliation: "St. Xavier's College (Autonomous), Burdwan, The University of Burdwan"
+  journal: "Preprints.org"
+  year: 2026
+  month: 12
+  doi: "10.20944/preprints202612.2396.v1"
+  url: "https://www.preprints.org/manuscript/202612.2396/v1"
