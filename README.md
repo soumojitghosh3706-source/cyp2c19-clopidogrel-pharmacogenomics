@@ -175,3 +175,32 @@ License: https://creativecommons.org/licenses/by/4.0/
 B.Sc. Biotechnology (Honours with Research)  
 St. Xavier's College (Autonomous), Burdwan  
 The University of Burdwan
+
+## Preprint & Archived Data
+
+- **Preprint (Preprints.org, v1):** [https://doi.org/10.20944/preprints202612.2396.v1](https://doi.org/10.20944/preprints202612.2396.v1) ([Direct page](https://www.preprints.org/manuscript/202612.2396/v1))
+- **Data & Analysis Archive (Zenodo):** [https://doi.org/10.5281/zenodo.25201933](https://doi.org/10.5281/zenodo.25201933)
+- **Author:** Soumojit Ghosh — St. Xavier's College (Autonomous), Burdwan, The University of Burdwan | [ORCID: 0009-0007-5749-3079](https://orcid.org/0009-0007-5749-3079)
+
+## How to Cite
+
+> Ghosh, S. (2026). Population Distribution and Clinical Pharmacogenomic Implications of *CYP2C19\*2* (rs4244285) for Clopidogrel Response. *Preprints.org*. https://doi.org/10.20944/preprints202612.2396.v1
+
+**Data Archive:**
+
+> Ghosh, S. (2026). *cyp2c19-clopidogrel-pharmacogenomics*. Zenodo. https://doi.org/10.5281/zenodo.25201933
+
+### BibTeX
+
+```bibtex
+@article{ghosh2026cyp2c19,
+  author  = {Ghosh, Soumojit},
+  title   = {Population Distribution and Clinical Pharmacogenomic Implications of {CYP2C19*2} (rs4244285) for Clopidogrel Response},
+  journal = {Preprints.org},
+  year    = {2026},
+  month   = dec,
+  doi     = {10.20944/preprints202612.2396.v1},
+  url     = {[https://www.preprints.org/manuscript/202612.2396/v1](https://www.preprints.org/manuscript/202612.2396/v1)},
+  note    = {Preprint}
+}
+```
